@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Well Actually Kids — Cổng Gia Đình (Học sinh & Phụ huynh)</title>
+  <title>Well Actually Kids — Gia đình & Bé</title>
   <style>
 
     /* Fixed Well Actually Tokens: Field Notes (Light) & Darkroom (Dark) */
@@ -431,29 +431,28 @@
     <div class="shell">
       <header class="topbar">
         <div>
-          <div class="brand-title">well<span class="dot">,</span> actually<span class="dot">.</span> Kids <span style="font-weight:400; color:var(--muted);">· Gia Đình (User)</span></div>
-          <div class="brand-sub">BẢN MÔ PHỎNG ĐỘC LẬP · BẢNG TPVN 2007 · VIỆN DINH DƯỠNG</div>
+          <div class="brand-title">well<span class="dot">,</span> actually<span class="dot">.</span> Kids</div>
+          <div style="font-size:13px; color:var(--muted); margin-top:4px;">Cùng bé ăn vui · Lớn khỏe mỗi ngày</div>
         </div>
         <div class="top-actions">
-          <span class="pill" id="active-child-badge">Minh An (3A)</span>
-          <button type="button" class="btn-sm" onclick="openSiblingPortal('nutritionist')">Mở cổng Nutritionist →</button>
-          <button type="button" class="btn-sm" onclick="resetDemoState()">Đặt lại mẫu</button>
-          <button id="theme-toggle" type="button" class="btn-sm">Chế độ tối (Darkroom)</button>
+          <span class="pill" id="active-child-badge">Bé Minh An · Lớp 3A</span>
+          
+          <button id="theme-toggle" type="button" class="btn-sm">Chế độ tối</button>
         </div>
       </header>
 
-      <nav class="role-nav-3" aria-label="Điều hướng cổng">
+      <nav class="role-nav-3" aria-label="Chọn mục">
 
         <button class="role-tab active" data-tab="kid" type="button">
-          <span class="r-kicker">1 · BÉ MĂNG NON</span>
-          <span class="r-title">Food-dex · Bụi Tre · Quiz</span>
+          <span class="r-kicker">Góc của bé</span>
+          <span class="r-title">Sticker &amp; Bụi Tre</span>
         </button>
         <button class="role-tab" data-tab="parent" type="button">
-          <span class="r-kicker">2 · PHỤ HUYNH (LOCK)</span>
-          <span class="r-title">Bù tối · Nutritionist · Dị ứng</span>
+          <span class="r-kicker">Góc bố mẹ</span>
+          <span class="r-title">Bữa ăn · Dị ứng · Tư vấn</span>
         </button>
         <button class="role-tab" data-tab="profile" type="button">
-          <span class="r-kicker">3 · HỒ SƠ &amp; LUẬT 91/2025</span>
+          <span class="r-kicker">Cài đặt</span>
           <span class="r-title">Quyền riêng tư · Tải dữ liệu</span>
         </button>
   
@@ -463,8 +462,8 @@
 
       <footer class="card" style="padding:12px 16px;">
         <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; align-items:center;">
-          <span class="mono">NÓI CÓ SÁCH, MÁCH CÓ CHỨNG · ĐỒNG BỘ TRỰC TIẾP VỚI CỔNG CÒN LẠI TRÊN CÙNG TRÌNH DUYỆT</span>
-          <span style="font-size:13px; color:var(--muted);">Tách biệt hoàn toàn khỏi app chính (16+) · Tuân thủ Luật 91/2025/QH15</span>
+          <span class="mono">NÓI CÓ SÁCH, MÁCH CÓ CHỨNG · BẢNG TPVN 2007 · VIỆN DINH DƯỠNG</span>
+          <span style="font-size:13px; color:var(--muted);">Không gian riêng an toàn cho trẻ dưới 16 tuổi</span>
         </div>
       </footer>
     </div>
@@ -525,7 +524,7 @@
         useNewNinTablePreview: false,
         wednesdayDishSwapped: false,
         dinnerNoteApproved: true,
-        dinnerNoteText: 'Hôm nay Minh An ăn 50% khay trưa (300/600 kcal, thiếu đạm & canxi). Tối nay bố mẹ ưu tiên thêm 1 miếng cá/đậu hũ + 1 hũ sữa chua ít đường nhé.',
+        dinnerNoteText: 'Hôm nay Minh An ăn một nửa bữa trưa (300/600 kcal). Tối nay bố mẹ ưu tiên thêm 1 miếng cá hoặc đậu hũ cùng 1 hũ sữa chua ít đường nhé.',
         dinnerCompensated: false,
         parentQuestion: '',
         nutritionistReply: '',
@@ -582,7 +581,7 @@
       persistAndSync();
       if (curTab) localStorage.setItem(PORTAL_TAB_KEY, curTab);
       render(false);
-      showToast('Đã đặt lại toàn bộ dữ liệu mô phỏng mặc định');
+      showToast('Đã đưa dữ liệu về trạng thái ban đầu');
     }
 
     // Standard school tray nutrition breakdown (every total derived from items)
@@ -725,10 +724,10 @@
           <polygon points="265,104 269,92 273,104" fill="var(--sage)"/>
           ${shootCount >= 2 ? '<polygon points="338,104 345,89 352,104" fill="var(--olive)"/>' : ''}
           ${goldenBlossom ? '<circle cx="306" cy="18" r="5" fill="#E2A93B"/><circle cx="297" cy="24" r="3.5" fill="#E2A93B"/>' : ''}
-          <text x="16" y="28" font-size="15" font-weight="700" fill="var(--olive)">Bụi Tre Măng Non · Lớp 3A</text>
-          <text x="16" y="48" font-size="13" fill="var(--ink)">Đã mọc ${nodes} đốt tre &amp; ${shootCount} búp măng mới${goldenBlossom ? ' · Hoa Tre Vàng' : ''}</text>
-          <text x="16" y="68" font-size="13" fill="var(--muted)">Mỗi sticker mới mọc +1 đốt tre</text>
-          <text x="16" y="88" font-size="11" fill="var(--muted)">Tre già măng mọc · Không xếp hạng</text>
+          <text x="16" y="28" font-size="15" font-weight="700" fill="var(--olive)">Bụi Tre Lớp 3A</text>
+          <text x="16" y="48" font-size="13" fill="var(--ink)">Đã lớn ${nodes} đốt tre &amp; ${shootCount} búp măng mới${goldenBlossom ? ' · Hoa Tre Vàng' : ''}</text>
+          <text x="16" y="68" font-size="13" fill="var(--muted)">Mỗi món mới giúp bụi tre cao thêm</text>
+          <text x="16" y="88" font-size="11" fill="var(--muted)">Cùng chăm mỗi ngày · Không xếp hạng</text>
         </svg>
       `;
     }
@@ -746,14 +745,17 @@
 
       if (state.kidMode === '11-14') {
         const waterPct = Math.min(100, Math.round((state.teenWaterMl / 1800) * 100));
-        const sugarStatus = state.teenSugarG > 25 ? `vượt ${Math.round(((state.teenSugarG - 25) / 25) * 100)}% (ngưỡng < 25g)` : `trong ngưỡng (< 25g)`;
+        const sugarStatus = state.teenSugarG > 25 ? `vượt ${Math.round(((state.teenSugarG - 25) / 25) * 100)}% (mức gợi ý dưới 25g)` : `trong mức gợi ý (< 25g)`;
         return `
           <div class="grid-2">
             <section class="card">
               <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
-                <div>
-                  <div style="display:flex; align-items:center; gap:12px; margin-bottom:4px;"><img src="${MANG_NON_SRC}" alt="Măng Non" class="pet-img" style="width:68px;" /><span class="mono">CHẾ ĐỘ 11–14 TUỔI · THCS</span></div>
-                  <h2>Nước, Đường tự do &amp; Quyền bầu món</h2>
+                <div style="display:flex; align-items:center; gap:12px;">
+                  <img src="${MANG_NON_SRC}" alt="Măng Non" class="pet-img" style="width:68px;" />
+                  <div>
+                    <h2 style="margin:0;">Nhật ký của Minh An (11–14 tuổi)</h2>
+                    <div style="font-size:13px; color:var(--muted);">Theo dõi nước uống và đồ ngọt hằng ngày</div>
+                  </div>
                 </div>
                 <div style="display:flex; gap:8px;">
                   <button type="button" class="btn-sm" onclick="state.kidMode='6-10'; render();">6–10 tuổi</button>
@@ -763,19 +765,19 @@
 
               <div class="card-nested">
                 <div style="display:flex; justify-content:space-between; align-items:center;">
-                  <strong>Nước uống hôm nay: ${state.teenWaterMl} / 1.800 ml</strong>
+                  <strong>Nước lọc hôm nay: ${state.teenWaterMl} / 1.800 ml</strong>
                   <span class="pill">${waterPct}%</span>
                 </div>
                 <div class="bar-track"><div class="bar-fill" style="width:${waterPct}%; background:var(--olive);"></div></div>
                 <div style="display:flex; gap:8px; flex-wrap:wrap;">
-                  <button type="button" class="btn-sm" onclick="state.teenWaterMl += 250; render(); showToast('+250 ml nước lọc')">+ 1 ly (250 ml)</button>
+                  <button type="button" class="btn-sm" onclick="state.teenWaterMl += 250; render(); showToast('Đã thêm 1 ly nước (250 ml)')">+ 1 ly (250 ml)</button>
                   <button type="button" class="btn-sm" onclick="state.teenWaterMl = Math.max(0, state.teenWaterMl - 250); render();">− 250 ml</button>
                 </div>
               </div>
 
               <div class="card-nested">
                 <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
-                  <strong>Đường tự do ước tính: ${state.teenSugarG} g / 25 g</strong>
+                  <strong>Đường từ đồ ngọt: ${state.teenSugarG} g / 25 g</strong>
                   <span style="font-size:13px; font-weight:600; color:var(--ink);">${sugarStatus}</span>
                 </div>
                 <div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, Math.round((state.teenSugarG/25)*100))}%; background:var(--mCarb);"></div></div>
@@ -787,24 +789,26 @@
             </section>
 
             <section class="card">
-              <span class="mono">CÂU ĐỐ DINH DƯỠNG &amp; PHẦN THƯỞNG THCS</span>
-              <h3>Quiz ngày: Bữa trưa bán trú đóng góp bao nhiêu % năng lượng cả ngày?</h3>
+              <div>
+                <h2 style="margin:0;">Câu đố nhanh hôm nay</h2>
+                <div style="font-size:13px; color:var(--muted); margin-top:4px;">Bữa trưa ở trường nên cung cấp khoảng bao nhiêu % năng lượng cả ngày?</div>
+              </div>
               <div style="display:grid; gap:8px;">
                 ${['10% – 15%', '30% – 40%', '70% – 80%'].map((opt, idx) => `
                   <button type="button" class="btn-sm ${state.teenQuizAnswered === idx ? (idx === 1 ? 'btn-olive' : '') : ''}" style="text-align:left;"
-                    onclick="state.teenQuizAnswered = ${idx}; render(); showToast('${idx === 1 ? 'Chính xác! Mở khóa quyền bầu chọn món ăn tuần sau!' : 'Chưa đúng — đáp án là 30% – 40% nhé!'}');">
+                    onclick="state.teenQuizAnswered = ${idx}; render(); showToast('${idx === 1 ? 'Chính xác! Bạn đã mở quyền chọn món tuần sau.' : 'Chưa đúng — gợi ý đúng là 30% – 40% nhé!'}');">
                     ${opt}
                   </button>
                 `).join('')}
               </div>
 
               <div class="dashed">
-                <span class="mono">PHẦN THƯỞNG ĐỘC LẬP · CỐ VẤN THỰC ĐƠN LỚP</span>
-                <h3 style="margin-top:4px;">Bầu chọn 1 món lành mạnh cho tuần sau (gửi Nutritionist)</h3>
-                <div style="display:grid; gap:8px; margin-top:8px;">
+                <h3>Gợi ý món ngon cho thực đơn tuần sau</h3>
+                <p style="margin:4px 0 8px; color:var(--muted); font-size:13px;">Chọn 1 món bạn thích để cô dinh dưỡng cân đối vào bữa trưa lớp mình:</p>
+                <div style="display:grid; gap:8px;">
                   ${['Cơm cá hồi áp chảo', 'Bún mọc rau củ thanh đạm', 'Cơm gà xé phay rau thơm'].map(dish => `
-                    <button type="button" class="btn-sm ${state.teenMenuVote === dish ? 'btn-olive' : ''}" style="text-align:left;" onclick="state.teenMenuVote='${dish}'; render(); showToast('Đã gửi phiếu bầu món «${dish}» sang cổng Nutritionist!');">
-                      ${state.teenMenuVote === dish ? '✓ Đã bầu: ' : '🗳️ '}${dish}
+                    <button type="button" class="btn-sm ${state.teenMenuVote === dish ? 'btn-olive' : ''}" style="text-align:left;" onclick="state.teenMenuVote='${dish}'; render(); showToast('Đã gửi bình chọn món «${dish}»!');">
+                      ${state.teenMenuVote === dish ? '✓ Đã chọn: ' : ''}${dish}
                     </button>
                   `).join('')}
                 </div>
@@ -816,15 +820,14 @@
 
       return `
         <div class="grid-2">
-          <!-- LEFT: MĂNG NON + ACCESSORY REWARDS + STICKER FOOD-DEX -->
+          <!-- LEFT: MĂNG NON + TỦ ĐỒ + BỘ SƯU TẬP STICKER -->
           <section class="card">
             <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
               <div style="display:flex; gap:12px; align-items:center;">
-                ${mangNonSvg(132, 'Chạm để cổ vũ!')}
+                ${mangNonSvg(132, 'Chạm cổ vũ!')}
                 <div>
-                  <span class="mono">CHẾ ĐỘ MĂNG NON · 6–10 TUỔI</span>
-                  <h2>Chào Minh An! Sưu tầm Sticker nhé</h2>
-                  <p style="margin:4px 0 0; color:var(--muted);">Không phạt khi quên, mỗi sticker mới giúp Bụi Tre Lớp 3A cao thêm 1 đốt.</p>
+                  <h2 style="margin:0;">Chào Minh An!</h2>
+                  <p style="margin:4px 0 0; color:var(--muted);">Cùng Măng Non sưu tầm món ngon và tưới cho Bụi Tre Lớp 3A lớn cao mỗi ngày.</p>
                 </div>
               </div>
               <div style="display:flex; gap:8px;">
@@ -835,17 +838,17 @@
 
             <div class="row-item">
               <div>
-                <strong>Tủ đồ Măng Non (Mở khóa từ Food-dex)</strong>
-                <div style="font-size:13px; color:var(--muted);">Sưu tầm ${unlockedCount}/6 Sticker để đổi trang phục thuần Việt</div>
+                <strong>Trang phục cho Măng Non</strong>
+                <div style="font-size:13px; color:var(--muted);">Đã có ${unlockedCount}/6 hình dán món ăn</div>
               </div>
               <div style="display:flex; gap:4px; flex-wrap:wrap;">
                 ${[
                   ['none', 'Mặc định', 0],
                   ['nonla', 'Nón lá', 3],
-                  ['apron', 'Tạp dề Bếp trưởng', 4]
+                  ['apron', 'Tạp dề bếp', 4]
                 ].map(([key, label, req]) => {
                   const locked = unlockedCount < req;
-                  return `<button type="button" class="btn-sm ${state.mascotAccessory === key ? 'btn-olive' : ''}" ${locked ? 'disabled' : ''} onclick="state.mascotAccessory='${key}'; render(); triggerPetCheer('Măng Non đã đội ${label}!');">${locked ? '🔒 ' : ''}${label}${locked ? ' ('+req+')' : ''}</button>`;
+                  return `<button type="button" class="btn-sm ${state.mascotAccessory === key ? 'btn-olive' : ''}" ${locked ? 'disabled' : ''} onclick="state.mascotAccessory='${key}'; render(); triggerPetCheer('Măng Non đã mặc ${label}!');">${locked ? '🔒 ' : ''}${label}${locked ? ' ('+req+')' : ''}</button>`;
                 }).join('')}
               </div>
             </div>
@@ -853,35 +856,35 @@
             <div class="dashed">
               <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
                 <div>
-                  <span class="mono">SỔ SƯU TẬP FOOD-DEX · TÁCH STICKER KIỂU POKÉMON</span>
-                  <h3 style="margin-top:4px;">Bách khoa Sticker Món Ăn của Minh An</h3>
+                  <h3 style="margin:0;">Bộ Sưu Tập Hình Dán Món Ăn</h3>
+                  <div style="font-size:13px; color:var(--muted);">Chụp ảnh bữa ăn để biến món ăn thành hình dán xinh xắn</div>
                 </div>
-                <span class="pill">${unlockedCount}/${state.passportFoods.length} Sticker</span>
+                <span class="pill">${unlockedCount}/${state.passportFoods.length} hình dán</span>
               </div>
 
-              <!-- Cutout Sticker Simulator -->
+              <!-- Cutout Sticker Stage -->
               <div class="cutout-stage ${state.stickerCutoutMode ? 'isolated' : 'raw-table'}" style="margin-bottom:12px;">
                 <div style="display:flex; align-items:center; gap:12px;">
                   <div class="${state.stickerCutoutMode ? 'sticker-cutout sticker-pop' : ''}">
                     ${foodStickerSvg(state.passportFoods[state.activeCutoutIndex].icon, 52)}
                   </div>
                   <div>
-                    <span class="mono" style="color:${state.stickerCutoutMode ? 'var(--olive)' : 'var(--ink)'};">
-                      ${state.stickerCutoutMode ? 'ĐÃ XÓA MẶT BÀN · VIỀN STICKER TRẮNG (0Đ ON-DEVICE)' : 'ẢNH CHỤP CÓ NỀN MẶT BÀN BÊN DƯỚI'}
-                    </span>
-                    <div><strong>${state.passportFoods[state.activeCutoutIndex].dex} ${state.passportFoods[state.activeCutoutIndex].label}</strong></div>
+                    <div style="font-size:13px; font-weight:700; color:${state.stickerCutoutMode ? 'var(--olive)' : 'var(--ink)'};">
+                      ${state.stickerCutoutMode ? 'Đã tách thành hình dán!' : 'Món đang đặt trên bàn ăn'}
+                    </div>
+                    <div><strong>${state.passportFoods[state.activeCutoutIndex].label}</strong></div>
                     <div style="font-size:13px; color:var(--muted);">
-                      ${state.stickerCutoutMode ? 'Ẩn hoàn toàn bàn/người xung quanh (Luật 91/2025) &amp; +1 đốt tre.' : 'Chạm nút chụp để tách vật thể món ăn thành sticker sưu tầm.'}
+                      ${state.stickerCutoutMode ? 'Bàn ăn phía sau đã được xóa gọn, chỉ giữ lại món ngon.' : 'Chụp để tách riêng món ăn thành hình dán bỏ vào sổ.'}
                     </div>
                   </div>
                 </div>
-                <button type="button" class="btn-sm btn-cam" onclick="state.stickerCutoutMode = !state.stickerCutoutMode; if(state.stickerCutoutMode){state.passportFoods[state.activeCutoutIndex].tried=true; triggerPetCheer('Đã tách Sticker & mọc thêm 1 đốt tre!');}else{showToast('Xem lại ảnh gốc trên mặt bàn');} render();">
-                  ${state.stickerCutoutMode ? 'Chụp món khác' : 'Chụp &amp; Tách Sticker'}
+                <button type="button" class="btn-sm btn-cam" onclick="state.stickerCutoutMode = !state.stickerCutoutMode; if(state.stickerCutoutMode){state.passportFoods[state.activeCutoutIndex].tried=true; triggerPetCheer('Tuyệt quá! Đã thêm hình dán & tưới thêm cho bụi tre!');}else{showToast('Đặt lại ảnh trên bàn ăn');} render();">
+                  ${state.stickerCutoutMode ? 'Thử món khác' : 'Chụp làm Sticker'}
                 </button>
               </div>
 
               <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
-                ${[['all','Tất cả ('+state.passportFoods.length+')'],['tried','Đã mở ('+unlockedCount+')'],['shiny','✨ Viền Vàng Dũng Cảm']].map(([k,lbl]) => `
+                ${[['all','Tất cả ('+state.passportFoods.length+')'],['tried','Đã có ('+unlockedCount+')'],['shiny','✨ Món dũng cảm']].map(([k,lbl]) => `
                   <button type="button" class="btn-sm ${state.foodDexFilter===k?'btn-olive':''}" onclick="state.foodDexFilter='${k}'; render();">${lbl}</button>
                 `).join('')}
               </div>
@@ -891,11 +894,11 @@
                   const idx = state.passportFoods.findIndex(x => x.id === pf.id);
                   const cls = pf.tried ? (pf.shiny ? 'unlocked shiny' : 'unlocked') : '';
                   return `
-                    <button type="button" class="sticker-card ${cls}" onclick="state.activeCutoutIndex=${idx}; state.passportFoods[${idx}].tried = !state.passportFoods[${idx}].tried; render(); if(state.passportFoods[${idx}].tried){triggerPetCheer('Mở khóa Sticker ' + state.passportFoods[${idx}].dex + ' ' + state.passportFoods[${idx}].label + '!');}else{showToast('Đã khóa tạm thẻ ' + state.passportFoods[${idx}].dex);}">
-                      <span class="mono">${pf.dex} · ${pf.group}</span>
+                    <button type="button" class="sticker-card ${cls}" onclick="state.activeCutoutIndex=${idx}; state.passportFoods[${idx}].tried = !state.passportFoods[${idx}].tried; render(); if(state.passportFoods[${idx}].tried){triggerPetCheer('Bé vừa sưu tầm thêm ' + state.passportFoods[${idx}].label + '!');}else{showToast('Đã bỏ đánh dấu ' + state.passportFoods[${idx}].label);}">
+                      <span style="font-size:11px; color:var(--muted); font-weight:600;">${pf.group}</span>
                       <div class="sticker-cutout">${foodStickerSvg(pf.icon, 40)}</div>
                       <strong style="font-size:13px;">${pf.label}</strong>
-                      <span style="font-size:11px; color:var(--muted);">${pf.tried ? (pf.shiny ? '✨ Huy hiệu Dũng Cảm' : 'Đã sưu tầm') : 'Chưa mở khóa'}</span>
+                      <span style="font-size:11px; color:var(--muted);">${pf.tried ? (pf.shiny ? '✨ Mới thử lần đầu' : 'Đã sưu tầm') : 'Chưa thử'}</span>
                     </button>
                   `;
                 }).join('')}
@@ -903,25 +906,25 @@
             </div>
           </section>
 
-          <!-- RIGHT: TASKS + TRAY GAME + BAMBOO GROVE -->
+          <!-- RIGHT: BỤI TRE + NHIỆM VỤ + KHAY TRƯA -->
           <section class="card">
             <div>
-              <span class="mono">BỤI TRE MĂNG NON · TIẾN ĐỘ TẬP THỂ LỚP 3A</span>
-              <h2 style="margin-top:4px;">Bụi Tre &amp; Hoa Tre Vàng Lớp 3A</h2>
+              <h2 style="margin:0;">Bụi Tre Lớp 3A</h2>
+              <div style="font-size:13px; color:var(--muted); margin-top:4px;">Cả lớp cùng chăm mỗi ngày, không thi đua cá nhân</div>
               <div style="margin-top:8px;">${classGardenSvg(basePoints)}</div>
             </div>
 
             <div class="dashed">
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
-                <h3>Nhiệm vụ thói quen hôm nay</h3>
-                <span class="pill">${state.tasks.filter(t=>t.done).length}/${state.tasks.length} hoàn thành</span>
+                <h3>Thói quen vui hôm nay</h3>
+                <span class="pill">${state.tasks.filter(t=>t.done).length}/${state.tasks.length} việc</span>
               </div>
               <div style="display:grid; gap:8px;">
                 ${state.tasks.map((task, i) => `
                   <div class="row-item">
                     <span>${task.done ? '✅' : '🌱'} <strong>${task.title}</strong></span>
-                    <button type="button" class="btn-sm ${task.done ? 'btn-olive' : ''}" onclick="state.tasks[${i}].done = !state.tasks[${i}].done; render(); if(state.tasks[${i}].done){triggerPetCheer('Tuyệt vời! Bụi tre vừa cao thêm 1 đốt!');}else{showToast('Đã bỏ đánh dấu');}">
-                      ${task.done ? 'Đã làm' : 'Đánh dấu xong'}
+                    <button type="button" class="btn-sm ${task.done ? 'btn-olive' : ''}" onclick="state.tasks[${i}].done = !state.tasks[${i}].done; render(); if(state.tasks[${i}].done){triggerPetCheer('Giỏi lắm! Bụi tre vừa cao thêm một chút!');}else{showToast('Đã bỏ đánh dấu');}">
+                      ${task.done ? 'Đã làm' : 'Hoàn thành'}
                     </button>
                   </div>
                 `).join('')}
@@ -929,17 +932,16 @@
             </div>
 
             <div class="dashed">
-              <span class="mono">TRÒ CHƠI XẾP KHAY CƠM CHUẨN</span>
-              <h3 style="margin-top:4px;">Khay trưa hôm nay của Minh An</h3>
+              <h3>Khay cơm trưa hôm nay của con</h3>
               <div style="display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:8px; margin-top:8px;">
-                <div class="card-nested"><span class="mono" style="color:var(--mCarb);">TINH BỘT</span><strong>${state.trayChoice.starch}</strong></div>
-                <div class="card-nested"><span class="mono" style="color:var(--mProt);">CHẤT ĐẠM</span><strong>${state.trayChoice.protein}</strong></div>
-                <div class="card-nested"><span class="mono" style="color:var(--olive);">RAU CỦ / CANH</span><strong>${state.trayChoice.veg}</strong></div>
-                <div class="card-nested"><span class="mono" style="color:var(--mFat);">TRÁNG MIỆNG</span><strong>${state.trayChoice.fruit}</strong></div>
+                <div class="card-nested"><span style="font-size:11px; font-weight:700; color:var(--mCarb);">Tinh bột</span><strong>${state.trayChoice.starch}</strong></div>
+                <div class="card-nested"><span style="font-size:11px; font-weight:700; color:var(--mProt);">Chất đạm</span><strong>${state.trayChoice.protein}</strong></div>
+                <div class="card-nested"><span style="font-size:11px; font-weight:700; color:var(--olive);">Rau &amp; Canh</span><strong>${state.trayChoice.veg}</strong></div>
+                <div class="card-nested"><span style="font-size:11px; font-weight:700; color:var(--mFat);">Tráng miệng</span><strong>${state.trayChoice.fruit}</strong></div>
               </div>
               <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:8px;">
                 ${['Ngon quá · Ăn hết', 'Vừa miệng · Ăn hết', 'Hơi nhiều · Ăn một nửa'].map(r => `
-                  <button type="button" class="btn-sm ${state.lunchRating === r ? 'btn-olive' : ''}" onclick="state.lunchRating='${r}'; render(); triggerPetCheer('Cảm ơn Minh An đã đánh giá bữa trưa!');">${r}</button>
+                  <button type="button" class="btn-sm ${state.lunchRating === r ? 'btn-olive' : ''}" onclick="state.lunchRating='${r}'; render(); triggerPetCheer('Cảm ơn Minh An đã chia sẻ bữa trưa!');">${r}</button>
                 `).join('')}
               </div>
             </div>
@@ -960,14 +962,13 @@
       if (!state.parentUnlocked) {
         return `
           <section class="card" style="max-width:520px; margin:0 auto;">
-            <span class="mono">CHẾ ĐỘ PHỤ HUYNH · PARENT LOCK</span>
-            <h2>Mở khóa quyền quản lý của Phụ huynh</h2>
-            <p style="margin:0; color:var(--muted);">Trẻ em không tự đổi được thiết lập dị ứng, đồng ý chia sẻ dữ liệu (Luật 91/2025) hoặc xem tư vấn từ Nutritionist.</p>
+            <h2>Mở khóa Góc Bố Mẹ</h2>
+            <p style="margin:0; color:var(--muted);">Khu vực riêng dành cho phụ huynh quản lý dị ứng, chia sẻ dữ liệu và trao đổi cùng chuyên gia dinh dưỡng.</p>
             <div class="card-nested">
-              <label for="pin-input" style="font-weight:600;">Nhập mã PIN phụ huynh (mô phỏng: <code>1234</code>)</label>
+              <label for="pin-input" style="font-weight:600;">Nhập mã PIN phụ huynh (mã thử: 1234)</label>
               <div style="display:flex; gap:8px;">
                 <input id="pin-input" class="input-field" type="password" value="1234" />
-                <button type="button" class="btn-olive" onclick="if(document.getElementById('pin-input').value==='1234'){state.parentUnlocked=true; render(); showToast('Đã mở khóa Chế độ Phụ huynh');}else{showToast('Sai mã PIN (thử 1234)');}">Mở khóa</button>
+                <button type="button" class="btn-olive" onclick="if(document.getElementById('pin-input').value==='1234'){state.parentUnlocked=true; render(); showToast('Đã mở Góc Bố Mẹ');}else{showToast('Sai mã PIN (thử 1234)');}">Mở khóa</button>
               </div>
             </div>
           </section>
@@ -976,42 +977,41 @@
 
       return `
         <div class="grid-2">
-          <!-- LEFT: LUNCH GAP + NUTRITIONIST <-> PARENT + COUPONS -->
+          <!-- LEFT: LUNCH GAP + NUTRITIONIST ADVICE + REWARDS -->
           <section class="card">
             <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
               <div>
-                <span class="mono">BỐ MẸ ↔ NUTRITIONIST · KHOẢNG TRỐNG BỮA TRƯA</span>
-                <h2>Gợi ý bù bữa tối từ Chuyên gia</h2>
+                <h2 style="margin:0;">Bữa trưa ở trường &amp; Gợi ý tối nay</h2>
+                <div style="font-size:13px; color:var(--muted);">Cập nhật từ cô giáo và chuyên gia dinh dưỡng</div>
               </div>
               <button type="button" class="btn-sm" onclick="state.parentUnlocked=false; render();">Khóa lại</button>
             </div>
 
             <div class="card-nested" style="background:${minhAn.lunchPct < 75 ? 'var(--amber)' : 'var(--sageWash)'}; border-color:${minhAn.lunchPct < 75 ? 'var(--amberInk)' : 'var(--olive)'};">
               <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-                <strong>Trưa nay Minh An ăn: ${lunchLabel(minhAn.lunchPct)} (${eatenKcal}/${totals.kcal} kcal)</strong>
-                <span class="pill ${minhAn.lunchPct < 75 ? 'pill-amber' : ''}">${gapKcal > 0 ? 'Thiếu ' + gapKcal + ' kcal so với khay chuẩn' : 'Đạt 100% khay trưa'}</span>
+                <strong>Trưa nay con ăn: ${lunchLabel(minhAn.lunchPct)} (${eatenKcal}/${totals.kcal} kcal)</strong>
+                <span class="pill ${minhAn.lunchPct < 75 ? 'pill-amber' : ''}">${gapKcal > 0 ? 'Thiếu khoảng ' + gapKcal + ' kcal' : 'Đạt đủ khay trưa'}</span>
               </div>
               ${state.dinnerNoteApproved ? `
                 <div style="font-size:13px; color:var(--ink);">
-                  <strong>Thẻ Nutritionist duyệt gửi:</strong> ${state.dinnerNoteText}
+                  <strong>Lời khuyên từ chuyên gia:</strong> ${state.dinnerNoteText}
                 </div>
                 <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
-                  <button type="button" class="btn-sm ${state.dinnerCompensated ? 'btn-olive' : ''}" onclick="state.dinnerCompensated = !state.dinnerCompensated; render(); showToast(state.dinnerCompensated ? 'Đã đồng bộ sang cổng Nutritionist: Bố mẹ đã bù tối!' : 'Đã hoàn tác xác nhận bữa tối');">
-                    ${state.dinnerCompensated ? '✓ Bố mẹ đã bổ sung ở nhà' : 'Xác nhận đã bù tối ở nhà'}
+                  <button type="button" class="btn-sm ${state.dinnerCompensated ? 'btn-olive' : ''}" onclick="state.dinnerCompensated = !state.dinnerCompensated; render(); showToast(state.dinnerCompensated ? 'Đã ghi nhận bổ sung bữa tối cho con!' : 'Đã hoàn tác xác nhận bữa tối');">
+                    ${state.dinnerCompensated ? '✓ Đã bổ sung bữa tối' : 'Xác nhận đã bù tối'}
                   </button>
-                  <span class="mono">NGUỒN: BẢNG TPVN 2007 · VIỆN DINH DƯỠNG</span>
                 </div>
-              ` : `<div style="font-size:13px; color:var(--muted);">Đang chờ Nutritionist duyệt thẻ gợi ý bên cổng Chuyên gia.</div>`}
+              ` : `<div style="font-size:13px; color:var(--muted);">Chuyên gia đang xem bữa trưa hôm nay của con.</div>`}
             </div>
 
             <div class="dashed">
-              <h3>Hỏi nhanh Nutritionist theo sự kiện</h3>
-              <p style="margin:4px 0 8px; color:var(--muted); font-size:13px;">Bố mẹ không phải gõ thực đơn dài; chỉ chọn câu hỏi theo món bé bỏ thừa hoặc kén ăn:</p>
+              <h3>Nhắn hỏi chuyên gia dinh dưỡng</h3>
+              <p style="margin:4px 0 8px; color:var(--muted); font-size:13px;">Chọn nhanh câu hỏi phù hợp nếu con kén món hoặc cần đổi thực phẩm tại nhà:</p>
               <div style="display:flex; gap:8px; flex-wrap:wrap;">
-                <button type="button" class="btn-sm ${state.parentQuestion.includes('cá thu') ? 'btn-olive' : ''}" onclick="state.parentQuestion='Bé không chịu ăn cá thu trưa nay, tối đổi sang đậu hũ hay trứng có đủ đạm không ạ?'; state.nutritionistReply=''; render(); showToast('Đã gửi câu hỏi sang cổng Nutritionist!');">
+                <button type="button" class="btn-sm ${state.parentQuestion.includes('cá thu') ? 'btn-olive' : ''}" onclick="state.parentQuestion='Bé không chịu ăn cá thu trưa nay, tối đổi sang đậu hũ hay trứng có đủ đạm không ạ?'; state.nutritionistReply=''; render(); showToast('Đã gửi câu hỏi tới chuyên gia!');">
                   Hỏi đổi món đạm thay cá
                 </button>
-                <button type="button" class="btn-sm ${state.parentQuestion.includes('bông cải') ? 'btn-olive' : ''}" onclick="state.parentQuestion='Bé hơi kén bông cải xanh, có cách chế biến nào dễ ăn hơn không?'; state.nutritionistReply=''; render(); showToast('Đã gửi câu hỏi sang cổng Nutritionist!');">
+                <button type="button" class="btn-sm ${state.parentQuestion.includes('bông cải') ? 'btn-olive' : ''}" onclick="state.parentQuestion='Bé hơi kén bông cải xanh, có cách chế biến nào dễ ăn hơn không?'; state.nutritionistReply=''; render(); showToast('Đã gửi câu hỏi tới chuyên gia!');">
                   Hỏi mẹo tập ăn rau xanh
                 </button>
               </div>
@@ -1019,56 +1019,56 @@
                 <div class="card-nested" style="margin-top:8px;">
                   <div style="font-size:13px;"><strong>Bố mẹ hỏi:</strong> ${state.parentQuestion}</div>
                   ${state.nutritionistReply
-                    ? `<div style="font-size:13px; color:var(--olive);"><strong>Nutritionist trả lời:</strong> ${state.nutritionistReply}</div>`
-                    : `<div class="mono" style="color:var(--amberInk);">ĐANG CHỜ NUTRITIONIST TRẢ LỜI Ở CỔNG CHUYÊN GIA...</div>`
+                    ? `<div style="font-size:13px; color:var(--olive);"><strong>Chuyên gia trả lời:</strong> ${state.nutritionistReply}</div>`
+                    : `<div style="font-size:13px; color:var(--amberInk); font-weight:600;">Đã gửi câu hỏi — chuyên gia sẽ phản hồi sớm.</div>`
                   }
                 </div>
               ` : ''}
             </div>
 
             <div class="dashed">
-              <span class="mono">PHẦN THƯỞNG GẮN KẾT · KHÔNG DÙNG KẸO BÁNH</span>
-              <h3 style="margin-top:4px;">Phiếu Đặc Quyền Măng Non (Từ ${unlockedCount} Sticker)</h3>
+              <h3>Phiếu thưởng gắn kết cùng con</h3>
+              <div style="font-size:13px; color:var(--muted); margin-top:4px;">Đổi từ ${unlockedCount} hình dán bé đã sưu tầm (không dùng bánh kẹo ngọt)</div>
               <div style="display:grid; gap:8px; margin-top:8px;">
                 <div class="row-item">
-                  <div><strong>Bé làm Bếp trưởng tối Thứ Bảy</strong><div style="font-size:13px; color:var(--muted);">Cùng bố mẹ chọn 1 món lành mạnh cho cả nhà</div></div>
-                  <button type="button" class="btn-sm ${state.claimedCoupons.chef ? 'btn-olive' : ''}" onclick="state.claimedCoupons.chef=!state.claimedCoupons.chef; render(); showToast('Đã xác nhận phiếu Bếp trưởng cuối tuần!');">${state.claimedCoupons.chef ? '✓ Đã trao phiếu' : 'Trao phiếu'}</button>
+                  <div><strong>Bé làm bếp trưởng tối Thứ Bảy</strong><div style="font-size:13px; color:var(--muted);">Cùng bố mẹ chọn 1 món lành mạnh cho cả nhà</div></div>
+                  <button type="button" class="btn-sm ${state.claimedCoupons.chef ? 'btn-olive' : ''}" onclick="state.claimedCoupons.chef=!state.claimedCoupons.chef; render(); showToast('Đã trao phiếu Bếp trưởng cuối tuần cho con!');">${state.claimedCoupons.chef ? '✓ Đã trao phiếu' : 'Trao phiếu'}</button>
                 </div>
                 <div class="row-item">
-                  <div><strong>Đi siêu thị săn 1 Sticker rau mới</strong><div style="font-size:13px; color:var(--muted);">Bé tự chọn 1 loại rau/quả lạ chưa có trong Food-dex</div></div>
-                  <button type="button" class="btn-sm ${state.claimedCoupons.market ? 'btn-olive' : ''}" onclick="state.claimedCoupons.market=!state.claimedCoupons.market; render(); showToast('Đã xác nhận phiếu Đi chợ săn Sticker!');">${state.claimedCoupons.market ? '✓ Đã trao phiếu' : 'Trao phiếu'}</button>
+                  <div><strong>Đi chợ chọn 1 loại rau mới</strong><div style="font-size:13px; color:var(--muted);">Bé tự chọn 1 món rau quả lạ để tối về làm hình dán</div></div>
+                  <button type="button" class="btn-sm ${state.claimedCoupons.market ? 'btn-olive' : ''}" onclick="state.claimedCoupons.market=!state.claimedCoupons.market; render(); showToast('Đã trao phiếu Đi chợ cùng bé!');">${state.claimedCoupons.market ? '✓ Đã trao phiếu' : 'Trao phiếu'}</button>
                 </div>
               </div>
             </div>
           </section>
 
-          <!-- RIGHT: CONSENT + ALLERGY + GROWTH SUMMARY + TASKS -->
+          <!-- RIGHT: ALLERGY + CONSENT + GROWTH + TASKS -->
           <section class="card">
-            <span class="mono">ĐỒNG Ý PHỤ HUYNH · LUẬT 91/2025</span>
-            <h2>Kiểm soát dữ liệu &amp; Dị ứng của Bé Minh An</h2>
+            <h2 style="margin:0;">Dị ứng &amp; Quyền riêng tư của con</h2>
 
             <div class="row-item" style="background:${state.consentGranted ? 'var(--sageWash)' : 'var(--dangerBg)'}; border-color:${state.consentGranted ? 'var(--olive)' : 'var(--danger)'};">
               <div>
-                <strong>Cho phép Trường &amp; Nutritionist xem nhật ký ăn + chỉ số đo</strong>
-                <div style="font-size:13px; color:var(--muted);">Tắt là cổng Giáo viên &amp; Nutritionist bị khóa hồ sơ Minh An ngay.</div>
+                <strong>Chia sẻ thông tin với cô giáo &amp; chuyên gia</strong>
+                <div style="font-size:13px; color:var(--muted);">Bố mẹ có thể tắt bất cứ lúc nào để ẩn hồ sơ của con.</div>
               </div>
-              <button type="button" class="${state.consentGranted ? 'btn-olive' : 'btn-danger'}" onclick="state.consentGranted = !state.consentGranted; render(); showToast(state.consentGranted ? 'Đã bật đồng ý chia sẻ' : 'Đã rút chia sẻ dữ liệu của bé');">
-                ${state.consentGranted ? 'Đang BẬT đồng ý' : 'Đang TẮT đồng ý'}
+              <button type="button" class="${state.consentGranted ? 'btn-olive' : 'btn-danger'}" onclick="state.consentGranted = !state.consentGranted; render(); showToast(state.consentGranted ? 'Đang bật chia sẻ với nhà trường' : 'Đã tắt chia sẻ dữ liệu của con');">
+                ${state.consentGranted ? 'Đang bật' : 'Đã tắt'}
               </button>
             </div>
 
             <div class="dashed">
-              <span class="mono" style="color:var(--danger);">AN TOÀN LÂM SÀNG · CỜ DỊ ỨNG CHẶN CỨNG</span>
-              <div style="display:grid; gap:8px; margin-top:8px;">
+              <h3>Thực phẩm bé bị dị ứng cần tránh</h3>
+              <p style="margin:4px 0 8px; color:var(--muted); font-size:13px;">Món chứa thành phần đã bật sẽ tự động bị chặn khỏi thực đơn ở trường.</p>
+              <div style="display:grid; gap:8px;">
                 ${[
-                  ['peanut', 'Đậu phộng / Lạc', 'Có trong món Gà xào lạc thứ Tư ở trường'],
+                  ['peanut', 'Đậu phộng / Lạc', 'Có thể có trong món gà xào lạc hoặc chè'],
                   ['shrimp', 'Tôm / Hải sản giáp xác', 'Cần lưu ý với canh chua hoặc chả giò'],
-                  ['milk', 'Sữa bò & chế phẩm sữa', 'Thay thế bằng sữa đậu nành tăng cường canxi']
+                  ['milk', 'Sữa bò & chế phẩm sữa', 'Đổi sang sữa đậu nành bổ sung canxi']
                 ].map(([k, title, desc]) => `
                   <div class="row-item" style="${state.allergies[k] ? 'border-color:var(--danger); background:var(--dangerBg);' : ''}">
                     <div><strong>${title}</strong><div style="font-size:13px; color:var(--muted);">${desc}</div></div>
-                    <button type="button" class="btn-sm ${state.allergies[k] ? 'btn-danger' : ''}" onclick="state.allergies['${k}'] = !state.allergies['${k}']; if('${k}'==='peanut' && state.allergies.peanut){state.wednesdayDishSwapped=false;} render(); showToast('Đã cập nhật dị ứng — đồng bộ ngay sang Nutritionist!');">
-                      ${state.allergies[k] ? 'Đang CHẶN CỨNG' : 'Không dị ứng'}
+                    <button type="button" class="btn-sm ${state.allergies[k] ? 'btn-danger' : ''}" onclick="state.allergies['${k}'] = !state.allergies['${k}']; if('${k}'==='peanut' && state.allergies.peanut){state.wednesdayDishSwapped=false;} render(); showToast('Đã cập nhật danh sách dị ứng cho nhà trường!');">
+                      ${state.allergies[k] ? 'Đang tránh' : 'Không dị ứng'}
                     </button>
                   </div>
                 `).join('')}
@@ -1077,19 +1077,19 @@
 
             <div class="dashed">
               <div class="card-nested" style="background:var(--sageWash);">
-                <span class="mono">HỒ SƠ TĂNG TRƯỞNG (NUTRITIONIST ĐÃ DUYỆT)</span>
-                <strong>Cao ${fmt1(minhAn.heightNow)} cm · Nặng ${fmt1(minhAn.weightKg)} kg · BMI ${fmt1(bmi)} kg/m²</strong>
-                <span style="font-size:13px;">Ngưỡng WHO 2007: Bình thường (−1 SD đến +1 SD) · Mục tiêu chiều cao Tanner: <strong>${fmt1(tannerGirl)} cm</strong> (±8,5 cm).</span>
+                <strong>Chỉ số phát triển gần nhất (Chuyên gia đã xem)</strong>
+                <span>Cao <strong>${fmt1(minhAn.heightNow)} cm</strong> · Nặng <strong>${fmt1(minhAn.weightKg)} kg</strong> · BMI <strong>${fmt1(bmi)} kg/m²</strong></span>
+                <span style="font-size:13px; color:var(--muted);">Theo chuẩn WHO 2007: Phát triển bình thường · Dự báo chiều cao trưởng thành (Tanner): <strong>${fmt1(tannerGirl)} cm</strong> (±8,5 cm).</span>
               </div>
             </div>
 
             <div class="dashed">
-              <h3>Duyệt nhiệm vụ tại nhà</h3>
+              <h3>Xác nhận thói quen ở nhà</h3>
               <div style="display:grid; gap:8px; margin-top:8px;">
                 ${state.tasks.map((t, i) => `
                   <div class="row-item">
                     <span>${t.title}</span>
-                    <button type="button" class="btn-sm ${t.done ? 'btn-olive' : ''}" onclick="state.tasks[${i}].done=!state.tasks[${i}].done; render();">${t.done ? 'Phụ huynh đã duyệt' : 'Duyệt xong'}</button>
+                    <button type="button" class="btn-sm ${t.done ? 'btn-olive' : ''}" onclick="state.tasks[${i}].done=!state.tasks[${i}].done; render();">${t.done ? 'Đã xác nhận' : 'Xác nhận'}</button>
                   </div>
                 `).join('')}
               </div>
@@ -1103,39 +1103,44 @@
       return `
         <div class="grid-2">
           <section class="card">
-            <span class="mono">CHUẨN APP STORE &amp; LUẬT 91/2025/QH15</span>
-            <h2>Quyền kiểm soát dữ liệu Gia đình (&lt; 16 tuổi)</h2>
-            <p style="margin:0; color:var(--muted);">Tách biệt hoàn toàn khỏi tài khoản người lớn. Phụ huynh có toàn quyền tải về, rút đồng ý, hoặc xóa vĩnh viễn dữ liệu và ảnh của bé.</p>
+            <h2 style="margin:0;">Quản lý dữ liệu &amp; Quyền riêng tư</h2>
+            <p style="margin:0; color:var(--muted);">Hồ sơ của bé được tách riêng hoàn toàn khỏi tài khoản người lớn và tuân thủ quy định bảo vệ dữ liệu trẻ em dưới 16 tuổi.</p>
             <div style="display:grid; gap:8px;">
               <div class="row-item">
-                <div><strong>Tải xuống toàn bộ dữ liệu của bé (JSON)</strong><div style="font-size:13px; color:var(--muted);">Bao gồm nhật ký bữa trưa, Food-dex và lịch sử đo</div></div>
-                <button type="button" class="btn-sm btn-olive" onclick="const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}); const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='well-actually-kids-minh-an.json'; a.click(); showToast('Đã tải xuống file JSON dữ liệu của bé!');">Tải dữ liệu</button>
+                <div><strong>Tải xuống dữ liệu của con</strong><div style="font-size:13px; color:var(--muted);">Lưu về máy nhật ký bữa trưa, hình dán và lịch sử chiều cao</div></div>
+                <button type="button" class="btn-sm btn-olive" onclick="const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}); const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='well-actually-kids-minh-an.json'; a.click(); showToast('Đã tải xuống file dữ liệu của con!');">Tải về</button>
               </div>
               <div class="row-item">
-                <div><strong>Chính sách quyền riêng tư trẻ em</strong><div style="font-size:13px; color:var(--muted);">Chỉ dùng Google Gemini Paid &amp; ảnh khay không dính mặt trẻ</div></div>
-                <button type="button" class="btn-sm" onclick="showToast('Đang mở bản tóm tắt Luật 91/2025 & chuyển dữ liệu xuyên biên giới');">Xem chính sách</button>
+                <div><strong>Chính sách quyền riêng tư</strong><div style="font-size:13px; color:var(--muted);">Ảnh món ăn chỉ giữ lại phần thực phẩm, không lưu mặt trẻ</div></div>
+                <button type="button" class="btn-sm" onclick="showToast('Đang mở bản tóm tắt chính sách bảo mật trẻ em');">Xem chính sách</button>
               </div>
               <div class="row-item">
-                <div><strong>Báo lỗi / Góp ý cho đội phát triển</strong><div style="font-size:13px; color:var(--muted);">Gửi kèm mã phiên mô phỏng không chứa ảnh riêng tư</div></div>
-                <button type="button" class="btn-sm" onclick="showToast('Đã ghi nhận phản hồi gửi đội kỹ thuật Bảo & Khánh!');">Báo lỗi</button>
+                <div><strong>Góp ý / Báo lỗi</strong><div style="font-size:13px; color:var(--muted);">Gửi phản hồi tới nhóm hỗ trợ Well Actually</div></div>
+                <button type="button" class="btn-sm" onclick="showToast('Đã ghi nhận góp ý của phụ huynh!');">Gửi góp ý</button>
               </div>
               <div class="row-item" style="border-color:var(--danger); background:var(--dangerBg);">
-                <div><strong style="color:var(--danger);">Xóa tài khoản &amp; Toàn bộ ảnh của bé</strong><div style="font-size:13px; color:var(--muted);">Hành động không thể hoàn tác trên dữ liệu thật</div></div>
-                <button type="button" class="btn-sm btn-danger" onclick="showToast('Mô phỏng: Đã gửi yêu cầu xóa sạch dữ liệu bé Minh An khỏi Supabase Kids');">Xóa tài khoản</button>
+                <div><strong style="color:var(--danger);">Xóa tài khoản &amp; Toàn bộ ảnh của bé</strong><div style="font-size:13px; color:var(--muted);">Xóa vĩnh viễn khỏi hệ thống và không thể khôi phục</div></div>
+                <button type="button" class="btn-sm btn-danger" onclick="showToast('Đã ghi nhận yêu cầu xóa dữ liệu bé Minh An');">Xóa tài khoản</button>
               </div>
             </div>
           </section>
 
           <section class="card">
-            <span class="mono">GIAO DIỆN &amp; THÔNG TIN BẢNG NGUỒN</span>
-            <h2>Tùy chọn hiển thị &amp; Nguồn dữ liệu</h2>
+            <h2 style="margin:0;">Giao diện &amp; Công cụ dùng thử</h2>
             <div class="row-item">
-              <div><strong>Chế độ màu Sáng / Tối</strong><div style="font-size:13px; color:var(--muted);">Field Notes (Sáng) &amp; Darkroom (Tối)</div></div>
+              <div><strong>Chế độ màu Sáng / Tối</strong><div style="font-size:13px; color:var(--muted);">Dịu mắt hơn khi bố mẹ xem buổi tối</div></div>
               <button type="button" class="btn-sm btn-olive" onclick="state.theme = state.theme==='light'?'dark':'light'; render();">Đang dùng: ${state.theme==='light'?'Sáng':'Tối'}</button>
             </div>
             <div class="card-nested">
-              <strong>Nguồn dinh dưỡng chính thức:</strong>
-              <span><code>BẢNG TPVN 2007 · VIỆN DINH DƯỠNG</code> (cùng bộ dữ liệu mở USDA, UK CoFID, Taiwan FDA). Các trường thiếu vi chất hiển thị <span class="pill-amber" style="padding:2px 8px; border-radius:8px;">CHƯA ĐỦ DỮ LIỆU</span> thay vì số 0.</span>
+              <strong>Nguồn số liệu dinh dưỡng:</strong>
+              <span>Mọi chỉ số lấy từ <code>BẢNG TPVN 2007 · VIỆN DINH DƯỠNG</code>. Khi thiếu thông tin vi chất, ứng dụng luôn ghi rõ <span class="pill-amber" style="padding:2px 8px; border-radius:8px;">CHƯA ĐỦ DỮ LIỆU</span> thay vì điền số 0.</span>
+            </div>
+            <div class="dashed">
+              <div style="font-size:13px; color:var(--muted); margin-bottom:8px;">Tiện ích dành cho người thử nghiệm:</div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button type="button" class="btn-sm" onclick="openSiblingPortal('nutritionist')">Mở cổng Chuyên gia →</button>
+                <button type="button" class="btn-sm" onclick="resetDemoState()">Đặt lại dữ liệu mẫu</button>
+              </div>
             </div>
           </section>
         </div>
@@ -1145,7 +1150,7 @@
     function render(shouldPersist = true) {
       if (shouldPersist) persistAndSync();
       document.getElementById('sim-root').setAttribute('data-theme', state.theme);
-      document.getElementById('theme-toggle').textContent = state.theme === 'light' ? 'Chế độ tối (Darkroom)' : 'Chế độ sáng (Field Notes)';
+      document.getElementById('theme-toggle').textContent = state.theme === 'light' ? 'Chế độ tối' : 'Chế độ sáng';
 
       document.querySelectorAll('.role-tab').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.tab === activeTab);
@@ -1153,8 +1158,8 @@
 
       const badge = document.getElementById('active-child-badge');
       badge.textContent = state.consentGranted
-        ? 'Minh An (3A) · Consent BẬT · ' + (state.allergies.peanut ? 'Dị ứng Đậu phộng' : 'Không dị ứng')
-        : 'Minh An (3A) · ĐÃ RÚT CONSENT (Luật 91/2025)';
+        ? 'Bé Minh An · Lớp 3A'
+        : 'Bé Minh An · Đã ẩn chia sẻ';
       badge.className = state.consentGranted ? 'pill' : 'pill pill-danger';
 
       const ws = document.getElementById('workspace');

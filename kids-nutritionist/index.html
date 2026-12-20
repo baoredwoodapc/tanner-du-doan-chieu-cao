@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Well Actually Kids — Cổng Chuyên Gia & Nhà Trường (Nutritionist · Giáo viên)</title>
+  <title>Well Actually Kids — Chuyên gia & Nhà trường</title>
   <style>
 
     /* Fixed Well Actually Tokens: Field Notes (Light) & Darkroom (Dark) */
@@ -431,30 +431,29 @@
     <div class="shell">
       <header class="topbar">
         <div>
-          <div class="brand-title">well<span class="dot">,</span> actually<span class="dot">.</span> Kids <span style="font-weight:400; color:var(--muted);">· Nutritionist & Trường Học</span></div>
-          <div class="brand-sub">BẢN MÔ PHỎNG ĐỘC LẬP · BẢNG TPVN 2007 · VIỆN DINH DƯỠNG</div>
+          <div class="brand-title">well<span class="dot">,</span> actually<span class="dot">.</span> Kids <span style="font-weight:400; color:var(--muted);">· Chuyên gia & Nhà trường</span></div>
+          <div style="font-size:13px; color:var(--muted); margin-top:4px;">Quản lý thực đơn bán trú · Theo dõi tăng trưởng · Báo cáo lớp</div>
         </div>
         <div class="top-actions">
-          <span class="pill" id="active-child-badge">Minh An (3A)</span>
-          <button type="button" class="btn-sm" onclick="openSiblingPortal('user')">Mở cổng Gia đình (User) →</button>
-          <button type="button" class="btn-sm" onclick="resetDemoState()">Đặt lại mẫu</button>
-          <button id="theme-toggle" type="button" class="btn-sm">Chế độ tối (Darkroom)</button>
+          <span class="pill" id="active-child-badge">Bé Minh An · Lớp 3A</span>
+          <button type="button" class="btn-sm" onclick="openSiblingPortal('user')">Mở cổng Gia đình →</button><button type="button" class="btn-sm" onclick="resetDemoState()">Đặt lại mẫu</button>
+          <button id="theme-toggle" type="button" class="btn-sm">Chế độ tối</button>
         </div>
       </header>
 
-      <nav class="role-nav-3" aria-label="Điều hướng cổng">
+      <nav class="role-nav-3" aria-label="Chọn mục">
 
         <button class="role-tab active" data-tab="expert" type="button">
-          <span class="r-kicker">1 · BÀN LÀM VIỆC NUTRITIONIST</span>
-          <span class="r-title">Triage · WHO/Tanner · Thực đơn</span>
+          <span class="r-kicker">Chuyên gia dinh dưỡng</span>
+          <span class="r-title">Tư vấn · Tăng trưởng · Thực đơn</span>
         </button>
         <button class="role-tab" data-tab="teacher" type="button">
-          <span class="r-kicker">2 · GIÁO VIÊN &amp; CÂN MẪU AI</span>
-          <span class="r-title">1 Ảnh Khay · 5 Mức · AI Benchmark</span>
+          <span class="r-kicker">Giáo viên &amp; Bếp ăn</span>
+          <span class="r-title">Chụp khay · Mức ăn hết · Cân mẫu</span>
         </button>
         <button class="role-tab" data-tab="tv" type="button">
-          <span class="r-kicker">3 · MÀN HÌNH TV LỚP 3A</span>
-          <span class="r-title">Bụi Tre Tập Thể (Safe Mode)</span>
+          <span class="r-kicker">Màn hình TV lớp</span>
+          <span class="r-title">Bụi Tre Lớp 3A</span>
         </button>
   
       </nav>
@@ -463,8 +462,8 @@
 
       <footer class="card" style="padding:12px 16px;">
         <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; align-items:center;">
-          <span class="mono">NÓI CÓ SÁCH, MÁCH CÓ CHỨNG · ĐỒNG BỘ TRỰC TIẾP VỚI CỔNG CÒN LẠI TRÊN CÙNG TRÌNH DUYỆT</span>
-          <span style="font-size:13px; color:var(--muted);">Tách biệt hoàn toàn khỏi app chính (16+) · Tuân thủ Luật 91/2025/QH15</span>
+          <span class="mono">NÓI CÓ SÁCH, MÁCH CÓ CHỨNG · BẢNG TPVN 2007 · VIỆN DINH DƯỠNG</span>
+          <span style="font-size:13px; color:var(--muted);">Dữ liệu học sinh tuân thủ quyền riêng tư & xác nhận phụ huynh</span>
         </div>
       </footer>
     </div>
@@ -525,7 +524,7 @@
         useNewNinTablePreview: false,
         wednesdayDishSwapped: false,
         dinnerNoteApproved: true,
-        dinnerNoteText: 'Hôm nay Minh An ăn 50% khay trưa (300/600 kcal, thiếu đạm & canxi). Tối nay bố mẹ ưu tiên thêm 1 miếng cá/đậu hũ + 1 hũ sữa chua ít đường nhé.',
+        dinnerNoteText: 'Hôm nay Minh An ăn một nửa bữa trưa (300/600 kcal). Tối nay bố mẹ ưu tiên thêm 1 miếng cá hoặc đậu hũ cùng 1 hũ sữa chua ít đường nhé.',
         dinnerCompensated: false,
         parentQuestion: '',
         nutritionistReply: '',
@@ -582,7 +581,7 @@
       persistAndSync();
       if (curTab) localStorage.setItem(PORTAL_TAB_KEY, curTab);
       render(false);
-      showToast('Đã đặt lại toàn bộ dữ liệu mô phỏng mặc định');
+      showToast('Đã đưa dữ liệu về trạng thái ban đầu');
     }
 
     // Standard school tray nutrition breakdown (every total derived from items)
@@ -725,10 +724,10 @@
           <polygon points="265,104 269,92 273,104" fill="var(--sage)"/>
           ${shootCount >= 2 ? '<polygon points="338,104 345,89 352,104" fill="var(--olive)"/>' : ''}
           ${goldenBlossom ? '<circle cx="306" cy="18" r="5" fill="#E2A93B"/><circle cx="297" cy="24" r="3.5" fill="#E2A93B"/>' : ''}
-          <text x="16" y="28" font-size="15" font-weight="700" fill="var(--olive)">Bụi Tre Măng Non · Lớp 3A</text>
-          <text x="16" y="48" font-size="13" fill="var(--ink)">Đã mọc ${nodes} đốt tre &amp; ${shootCount} búp măng mới${goldenBlossom ? ' · Hoa Tre Vàng' : ''}</text>
-          <text x="16" y="68" font-size="13" fill="var(--muted)">Mỗi sticker mới mọc +1 đốt tre</text>
-          <text x="16" y="88" font-size="11" fill="var(--muted)">Tre già măng mọc · Không xếp hạng</text>
+          <text x="16" y="28" font-size="15" font-weight="700" fill="var(--olive)">Bụi Tre Lớp 3A</text>
+          <text x="16" y="48" font-size="13" fill="var(--ink)">Đã lớn ${nodes} đốt tre &amp; ${shootCount} búp măng mới${goldenBlossom ? ' · Hoa Tre Vàng' : ''}</text>
+          <text x="16" y="68" font-size="13" fill="var(--muted)">Mỗi món mới giúp bụi tre cao thêm</text>
+          <text x="16" y="88" font-size="11" fill="var(--muted)">Cùng chăm mỗi ngày · Không xếp hạng</text>
         </svg>
       `;
     }
@@ -749,11 +748,11 @@
 
       return `
         <div class="grid-2">
-          <!-- LEFT: MEASUREMENT DAY + ERROR FLAGS + WHO/TANNER -->
+          <!-- LEFT: MEASUREMENT DAY + WHO/TANNER -->
           <section class="card">
             <div>
-              <span class="mono">VIỆN DINH DƯỠNG · NGÀY ĐO NHÂN TRẮC</span>
-              <h2>Danh sách Lớp 3A &amp; Cờ phát hiện sai số đo</h2>
+              <h2 style="margin:0;">Học sinh Lớp 3A &amp; Kiểm tra sai số đo</h2>
+              <div style="font-size:13px; color:var(--muted);">Tự động gắn cờ nếu chiều cao kỳ mới thấp hơn kỳ trước</div>
             </div>
 
             <div style="display:grid; gap:8px;">
@@ -764,14 +763,14 @@
                 return `
                   <div class="row-item" style="${isSel ? 'border-color:var(--olive); border-width:2px;' : ''}">
                     <div>
-                      <strong>${stu.name}</strong> (${stu.age} tuổi) · Bữa trưa: <strong>${stu.lunchPct}%</strong>
+                      <strong>${stu.name}</strong> (${stu.age} tuổi) · Trưa ăn: <strong>${stu.lunchPct}%</strong>
                       ${isBlocked
-                        ? `<div style="color:var(--danger);">Bị khóa theo công tắc Consent Phụ huynh (Luật 91/2025)</div>`
+                        ? `<div style="color:var(--danger);">Phụ huynh đang tạm tắt chia sẻ hồ sơ</div>`
                         : `<div style="font-size:13px; color:var(--muted);">Cao: ${fmt1(stu.heightPrev)} → <strong>${fmt1(stu.heightNow)} cm</strong> · Nặng: ${fmt1(stu.weightKg)} kg</div>`
                       }
                     </div>
                     <div style="display:flex; gap:8px; align-items:center;">
-                      ${!isBlocked && heightDrop ? `<span class="pill pill-danger">Cờ sai số đo (−${fmt1(stu.heightPrev - stu.heightNow)} cm)</span>` : ''}
+                      ${!isBlocked && heightDrop ? `<span class="pill pill-danger">Cần đo lại (−${fmt1(stu.heightPrev - stu.heightNow)} cm)</span>` : ''}
                       <button type="button" class="btn-sm ${isSel ? 'btn-olive' : ''}" onclick="state.selectedChildId='${stu.id}'; state.tanner={sex:'${stu.sex}', father:${stu.fatherCm}, mother:${stu.motherCm}}; render();">
                         Xem hồ sơ
                       </button>
@@ -783,37 +782,37 @@
 
             ${childBlocked ? `
               <div class="card-nested" style="background:var(--dangerBg); border-color:var(--danger);">
-                <strong style="color:var(--danger);">Không thể mở hồ sơ Minh An</strong>
-                <span>Phụ huynh đang TẮT đồng ý chia sẻ bên cổng Gia Đình. Cần phụ huynh bật lại để xem.</span>
+                <strong style="color:var(--danger);">Hồ sơ Minh An đang được phụ huynh ẩn</strong>
+                <span>Chuyên gia chỉ xem lại được khi phụ huynh bật quyền chia sẻ trong Góc Bố Mẹ.</span>
               </div>
             ` : `
               <div class="card-nested">
                 <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-                  <strong>Hồ sơ: ${selected.name} · BMI hiện tại: ${fmt1(bmi)} kg/m²</strong>
+                  <strong>Hồ sơ: ${selected.name} · BMI: ${fmt1(bmi)} kg/m²</strong>
                   ${selected.heightNow < selected.heightPrev
-                    ? `<button type="button" class="btn-sm btn-danger" onclick="state.roster.find(x=>x.id==='${selected.id}').heightNow = 128.5; render(); showToast('Đã hiệu chỉnh chiều cao đo lại từ 123,0 → 128,5 cm');">Sửa sai số đo thành 128,5 cm</button>`
-                    : `<span class="pill">Chỉ số đo hợp lệ</span>`
+                    ? `<button type="button" class="btn-sm btn-danger" onclick="state.roster.find(x=>x.id==='${selected.id}').heightNow = 128.5; render(); showToast('Đã cập nhật chiều cao đo lại: 128,5 cm');">Sửa số đo thành 128,5 cm</button>`
+                    : `<span class="pill">Số đo hợp lệ</span>`
                   }
                 </div>
                 <div style="font-size:13px; color:var(--muted);">
-                  Ngưỡng mục tiêu WHO 2007 (BMI-theo-tuổi &amp; Z-score): ${selected.id === 'kh' ? 'Cảnh báo nhẹ: xu hướng vượt ngưỡng (+1 SD)' : (selected.id === 'gb' ? 'Theo dõi nhẹ cân / ăn ít tại lớp' : 'Trong vùng tăng trưởng bình thường (-1 SD đến +1 SD)')}.
+                  Đánh giá WHO 2007: ${selected.id === 'kh' ? 'Lưu ý theo dõi xu hướng tăng cân (+1 SD)' : (selected.id === 'gb' ? 'Lưu ý theo dõi nhẹ cân & ăn ít tại lớp' : 'Phát triển trong ngưỡng bình thường (−1 SD đến +1 SD)')}.
                 </div>
               </div>
             `}
 
             <div class="dashed">
-              <h3>Tính nhanh Chiều cao mục tiêu Tanner trên hồ sơ</h3>
+              <h3>Ước tính chiều cao mục tiêu (Tanner)</h3>
               <div style="display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:8px; margin-top:8px;">
                 <div>
-                  <label class="mono">GIỚI TÍNH</label>
+                  <label class="mono">Giới tính</label>
                   <button type="button" class="btn-sm" style="width:100%;" onclick="state.tanner.sex = state.tanner.sex==='boy'?'girl':'boy'; render();">${t.sex === 'boy' ? 'Bé trai (+6,5)' : 'Bé gái (−6,5)'}</button>
                 </div>
                 <div>
-                  <label class="mono">BỐ (CM)</label>
+                  <label class="mono">Cao bố (cm)</label>
                   <input class="input-field" type="number" value="${t.father}" oninput="const v=parseFloat(this.value); if(Number.isFinite(v)){state.tanner.father=v; persistAndSync(); updateTannerBox();}" />
                 </div>
                 <div>
-                  <label class="mono">MẸ (CM)</label>
+                  <label class="mono">Cao mẹ (cm)</label>
                   <input class="input-field" type="number" value="${t.mother}" oninput="const v=parseFloat(this.value); if(Number.isFinite(v)){state.tanner.mother=v; persistAndSync(); updateTannerBox();}" />
                 </div>
               </div>
@@ -823,25 +822,24 @@
             </div>
           </section>
 
-          <!-- RIGHT: 2-WAY TRIAGE + WEEKLY MENU + NEW NIN TABLE PREVIEW -->
+          <!-- RIGHT: TRIAGE + WEEKLY MENU -->
           <section class="card">
-            <span class="mono">HỘP THƯ TRIAGE 2 CHIỀU · BỐ MẸ · GIÁO VIÊN · HỌC SINH</span>
-            <h2>Duyệt gợi ý Bố mẹ &amp; Phản hồi Thực đơn</h2>
+            <h2 style="margin:0;">Trao đổi với Bố mẹ &amp; Giáo viên</h2>
 
             <div class="card-nested" style="background:var(--sageWash);">
               <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
-                <strong>1. Bố mẹ Minh An (${lunchLabel(state.roster[0].lunchPct)})</strong>
-                <button type="button" class="btn-sm ${state.dinnerNoteApproved ? 'btn-olive' : ''}" onclick="state.dinnerNoteApproved=true; render(); showToast('Đã duyệt gửi thẻ bù tối sang cổng Gia Đình!');">
-                  ${state.dinnerNoteApproved ? (state.dinnerCompensated ? '✓ Phụ huynh đã bù tối' : 'Đã duyệt gửi Phụ huynh') : 'Duyệt gửi Phụ huynh'}
+                <strong>1. Gợi ý bữa tối cho gia đình Minh An (${lunchLabel(state.roster[0].lunchPct)})</strong>
+                <button type="button" class="btn-sm ${state.dinnerNoteApproved ? 'btn-olive' : ''}" onclick="state.dinnerNoteApproved=true; render(); showToast('Đã gửi gợi ý bữa tối cho phụ huynh Minh An!');">
+                  ${state.dinnerNoteApproved ? (state.dinnerCompensated ? '✓ Phụ huynh đã bổ sung' : 'Đã gửi phụ huynh') : 'Duyệt gửi phụ huynh'}
                 </button>
               </div>
               <div style="font-size:13px; color:var(--muted);">${state.dinnerNoteText}</div>
               ${state.parentQuestion ? `
                 <div class="dashed" style="padding-top:8px;">
-                  <div style="font-size:13px;"><strong>Câu hỏi từ Bố mẹ:</strong> ${state.parentQuestion}</div>
+                  <div style="font-size:13px;"><strong>Phụ huynh hỏi:</strong> ${state.parentQuestion}</div>
                   <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:8px;">
-                    <button type="button" class="btn-sm ${state.nutritionistReply ? 'btn-olive' : ''}" onclick="state.nutritionistReply='Hoàn toàn được ạ! Bố mẹ cho bé ăn 100g đậu hũ sốt cà hoặc 1 quả trứng + 1 hộp sữa chua để bù đạm và canxi nhé.'; render(); showToast('Đã trả lời sang cổng Gia Đình!');">
-                      ${state.nutritionistReply ? '✓ Đã trả lời Phụ huynh' : 'Gửi mẫu tư vấn chuẩn 1 chạm'}
+                    <button type="button" class="btn-sm ${state.nutritionistReply ? 'btn-olive' : ''}" onclick="state.nutritionistReply='Hoàn toàn được ạ! Bố mẹ cho bé ăn 100g đậu hũ sốt cà hoặc 1 quả trứng + 1 hộp sữa chua để bù đạm và canxi nhé.'; render(); showToast('Đã gửi tư vấn cho phụ huynh!');">
+                      ${state.nutritionistReply ? '✓ Đã trả lời phụ huynh' : 'Gửi tư vấn mẫu 1 chạm'}
                     </button>
                   </div>
                 </div>
@@ -851,18 +849,18 @@
             <div class="card-nested" style="${state.teacherDishFeedback.sent && !state.teacherDishFeedback.ackByNutritionist ? 'background:var(--amber); border-color:var(--amberInk);' : ''}">
               <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
                 <div>
-                  <strong>2. Tín hiệu từ GVCN Lớp 3A: ${state.teacherDishFeedback.dish}</strong>
-                  <div style="font-size:13px; color:var(--muted);">${state.teacherDishFeedback.sent ? `GVCN báo ${state.teacherDishFeedback.wastePct}% lớp bỏ thừa món này.` : 'Chưa có phản hồi món thừa mới từ tab Giáo viên.'}</div>
+                  <strong>2. Phản hồi từ giáo viên Lớp 3A: ${state.teacherDishFeedback.dish}</strong>
+                  <div style="font-size:13px; color:var(--muted);">${state.teacherDishFeedback.sent ? `Có ${state.teacherDishFeedback.wastePct}% học sinh bỏ thừa món này.` : 'Chưa có báo cáo món thừa mới từ lớp.'}</div>
                 </div>
                 ${state.teacherDishFeedback.sent ? `
-                  <button type="button" class="btn-sm ${state.teacherDishFeedback.ackByNutritionist ? 'btn-olive' : ''}" onclick="state.teacherDishFeedback.ackByNutritionist=true; render(); showToast('Đã tiếp nhận đổi món cho tuần tới!');">
-                    ${state.teacherDishFeedback.ackByNutritionist ? '✓ Đã đổi thực đơn' : 'Tiếp nhận đổi món'}
+                  <button type="button" class="btn-sm ${state.teacherDishFeedback.ackByNutritionist ? 'btn-olive' : ''}" onclick="state.teacherDishFeedback.ackByNutritionist=true; render(); showToast('Đã ghi nhận đổi món vào thực đơn tuần sau!');">
+                    ${state.teacherDishFeedback.ackByNutritionist ? '✓ Đã cập nhật thực đơn' : 'Đổi món tuần sau'}
                   </button>
                 ` : ''}
               </div>
               ${state.teenMenuVote ? `
                 <div class="dashed" style="padding-top:8px;">
-                  <strong>3. Phiếu bầu từ Khối 11–14 tuổi:</strong> Học sinh đề xuất món <span class="pill">${state.teenMenuVote}</span>
+                  <strong>3. Đề xuất từ học sinh lớn:</strong> <span class="pill">${state.teenMenuVote}</span>
                 </div>
               ` : ''}
             </div>
@@ -870,28 +868,28 @@
             <div class="dashed">
               <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
                 <div>
-                  <span class="mono">THỰC ĐƠN TUẦN BÁN TRÚ · DỊ ỨNG &amp; CHUẨN TPVN</span>
-                  <h2 style="margin-top:4px;">Thực đơn Lớp 3A (30–40% nhu cầu ngày)</h2>
+                  <h2 style="margin:0;">Thực đơn bán trú tuần · Lớp 3A</h2>
+                  <div style="font-size:13px; color:var(--muted);">Mục tiêu bữa trưa: 30–40% năng lượng cả ngày</div>
                 </div>
-                <button type="button" class="btn-sm ${state.useNewNinTablePreview ? 'btn-olive' : ''}" onclick="state.useNewNinTablePreview=!state.useNewNinTablePreview; render(); showToast(state.useNewNinTablePreview ? 'Mô phỏng nạp Bảng TPVN mới (~853 món) — NFR-15: 0 sửa code math!' : 'Quay lại Bảng TPVN 2007 (526 món)');">
-                  ${state.useNewNinTablePreview ? '✓ Đang thử Bảng Mới (853 món)' : 'Thử Bảng TPVN Mới (853 món)'}
+                <button type="button" class="btn-sm ${state.useNewNinTablePreview ? 'btn-olive' : ''}" onclick="state.useNewNinTablePreview=!state.useNewNinTablePreview; render(); showToast(state.useNewNinTablePreview ? 'Đang xem với Bảng TPVN mới (853 món)' : 'Đang xem với Bảng TPVN 2007 (526 món)');">
+                  ${state.useNewNinTablePreview ? '✓ Nguồn: Bảng Mới (853 món)' : 'Xem thử Bảng Mới (853 món)'}
                 </button>
               </div>
 
               <div style="display:grid; gap:8px; margin-top:8px;">
                 <div class="row-item"><div><strong>Thứ Hai:</strong> Cơm · Thịt kho trứng · Canh rau ngót · Chuối</div><span class="pill">600 kcal (35%)</span></div>
-                <div class="row-item"><div><strong>Thứ Ba:</strong> Cơm · ${state.teacherDishFeedback.ackByNutritionist ? 'Phi-lê cá hồi/cá lóc áp chảo (đã thay)' : 'Cá thu sốt cà'} · Bông cải · Cam</div><span class="pill">575 kcal (34%)</span></div>
+                <div class="row-item"><div><strong>Thứ Ba:</strong> Cơm · ${state.teacherDishFeedback.ackByNutritionist ? 'Phi-lê cá lóc áp chảo (đã thay)' : 'Cá thu sốt cà'} · Bông cải · Cam</div><span class="pill">575 kcal (34%)</span></div>
                 ${state.allergies.peanut && !state.wednesdayDishSwapped ? `
                   <div class="card-nested" style="background:var(--dangerBg); border-color:var(--danger);">
                     <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
-                      <strong style="color:var(--danger);">⛔ CHẶN CỨNG DỊ ỨNG — Thứ Tư: Gà xào lạc (đậu phộng)</strong>
-                      <button type="button" class="btn-sm btn-danger" onclick="state.wednesdayDishSwapped=true; render(); showToast('Đã đổi sang Gà xào nấm hương an toàn!');">Đổi món an toàn 1 chạm</button>
+                      <strong style="color:var(--danger);">⛔ Chặn dị ứng — Thứ Tư: Gà xào lạc (đậu phộng)</strong>
+                      <button type="button" class="btn-sm btn-danger" onclick="state.wednesdayDishSwapped=true; render(); showToast('Đã đổi sang Gà xào nấm hương an toàn cho lớp!');">Đổi món an toàn 1 chạm</button>
                     </div>
-                    <span style="font-size:13px; color:var(--danger);">Xung đột cờ dị ứng <strong>Đậu phộng</strong> từ Phụ huynh Minh An. Chặn phát hành cho tới khi đổi.</span>
+                    <span style="font-size:13px; color:var(--danger);">Trùng dị ứng <strong>Đậu phộng</strong> của bé Minh An. Cần đổi món trước khi phát hành thực đơn.</span>
                   </div>
                 ` : `
                   <div class="row-item" style="background:var(--sageWash);">
-                    <div><strong>Thứ Tư:</strong> ${state.wednesdayDishSwapped ? 'Cơm · Gà xào nấm hương (đã đổi an toàn) · Canh bí' : 'Cơm · Gà xào lạc (đậu phộng) · Canh bí'}</div>
+                    <div><strong>Thứ Tư:</strong> ${state.wednesdayDishSwapped ? 'Cơm · Gà xào nấm hương (đã thay thế) · Canh bí' : 'Cơm · Gà xào lạc (đậu phộng) · Canh bí'}</div>
                     <span class="pill">590 kcal (35%)</span>
                   </div>
                 `}
@@ -900,9 +898,9 @@
               </div>
 
               <div class="card-nested" style="margin-top:8px;">
-                <span class="mono">${state.useNewNinTablePreview ? 'MÔ PHỎNG LI-XĂNG BẢNG TPVN MỚI (853 THỰC PHẨM + 1.092 MÓN ĂN)' : 'NGUỒN HIỆN TẠI: BẢNG TPVN 2007 · VIỆN DINH DƯỠNG (526 MÓN)'}</span>
+                <span class="mono">${state.useNewNinTablePreview ? 'NGUỒN: BẢNG TPVN MỚI · VIỆN DINH DƯỠNG (853 MÓN)' : 'NGUỒN: BẢNG TPVN 2007 · VIỆN DINH DƯỠNG (526 MÓN)'}</span>
                 <span>• Năng lượng trưa trung bình tuần: <strong>588 kcal (~34,6%)</strong> — đạt chuẩn 30–40%.</span>
-                <span>• Vitamin D &amp; Selen: ${state.useNewNinTablePreview ? '<span class="pill">Đã đủ dữ liệu (32% nhu cầu ngày)</span>' : '<span class="pill-amber" style="padding:2px 8px; border-radius:8px;">CHƯA ĐỦ DỮ LIỆU</span> (TPVN 2007 phủ Vit D 7%, Iốt 0%)'}</span>
+                <span>• Vitamin D &amp; Selen: ${state.useNewNinTablePreview ? '<span class="pill">Đủ dữ liệu (32% nhu cầu ngày)</span>' : '<span class="pill-amber" style="padding:2px 8px; border-radius:8px;">CHƯA ĐỦ DỮ LIỆU</span>'}</span>
               </div>
             </div>
           </section>
@@ -918,32 +916,30 @@
 
       return `
         <div class="grid-2">
-          <!-- LEFT: 1 PHOTO + STUDENT AI BENCHMARK -->
+          <!-- LEFT: 1 PHOTO COVERS WHOLE CLASS + WEIGHED SAMPLE CHECK -->
           <section class="card">
             <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
               <div>
-                <span class="mono">KHAY CƠM CHUẨN LỚP 3A · 1 ẢNH CHO CẢ LỚP</span>
-                <h2>Chụp khay mẫu &amp; Đối chiếu Cân Sinh viên</h2>
+                <h2 style="margin:0;">Khay cơm chuẩn Lớp 3A</h2>
+                <div style="font-size:13px; color:var(--muted);">Chụp 1 khay đại diện cho cả lớp</div>
               </div>
-              <button type="button" class="btn-cam" onclick="state.classTrayScanned=true; render(); showToast('Đã đọc 1 ảnh khay chuẩn — áp dụng cho cả 32 học sinh Lớp 3A');">
-                ${state.classTrayScanned ? 'Chụp lại khay chuẩn' : 'Chụp 1 ảnh khay chuẩn'}
+              <button type="button" class="btn-cam" onclick="state.classTrayScanned=true; render(); showToast('Đã lưu ảnh khay chuẩn hôm nay cho Lớp 3A');">
+                ${state.classTrayScanned ? 'Chụp lại khay chuẩn' : 'Chụp khay chuẩn'}
               </button>
             </div>
 
             ${!state.classTrayScanned ? `
               <div class="card-nested" style="border-style:dashed; text-align:center; padding:24px;">
-                <p style="margin:0; font-weight:600;">Nhấn nút cam phía trên để mô phỏng cô nuôi/giáo viên chụp 1 khay chuẩn bữa trưa</p>
-                <p style="margin:4px 0 0; color:var(--muted);">Tách nền ẩn danh khuôn mặt (Luật 91/2025) &amp; tạo cặp ảnh Ground Truth cho sinh viên cân đo.</p>
+                <p style="margin:0; font-weight:600;">Nhấn nút cam phía trên để chụp 1 khay cơm mẫu hôm nay</p>
+                <p style="margin:4px 0 0; color:var(--muted);">Chỉ giữ khung khay cơm, không chụp mặt trẻ em.</p>
               </div>
             ` : `
               <div class="card-nested" style="background:var(--sageWash);">
                 <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
                   <strong>Tổng 1 khay chuẩn: ${totals.kcal} kcal (${lunchPct}% nhu cầu ngày)</strong>
-                  <div style="display:flex; gap:8px;">
-                    <button type="button" class="btn-sm ${state.showStudentAiBenchmark ? 'btn-olive' : ''}" onclick="state.showStudentAiBenchmark=!state.showStudentAiBenchmark; render();">
-                      ${state.showStudentAiBenchmark ? '✓ Đang xem Cân mẫu AI-Test' : 'So sánh Cân mẫu (/admin/ai-test)'}
-                    </button>
-                  </div>
+                  <button type="button" class="btn-sm ${state.showStudentAiBenchmark ? 'btn-olive' : ''}" onclick="state.showStudentAiBenchmark=!state.showStudentAiBenchmark; render();">
+                    ${state.showStudentAiBenchmark ? '✓ Ẩn số cân đối chứng' : 'Đối chiếu cân thực tế'}
+                  </button>
                 </div>
                 <div style="font-size:13px; color:var(--ink);">
                   Đạm <strong style="color:var(--mProt);">${fmt1(totals.prot)}g</strong> ·
@@ -954,8 +950,7 @@
                 </div>
                 ${state.showStudentAiBenchmark ? `
                   <div class="card-nested" style="background:var(--paper);">
-                    <span class="mono">BENCHMARK /ADMIN/AI-TEST · GEMINI PAID (&le; 840Đ/BỮA)</span>
-                    <span>Tổng cân thật sinh viên: <strong>${totals.eatenG}g</strong> · AI ảnh đoán: <strong>${totals.aiGuessG}g</strong> (lệch ${Math.round(((totals.aiGuessG - totals.eatenG)/totals.eatenG)*100)}% — đạt chuẩn <code>MT-05 &le; &plusmn;20%</code>).</span>
+                    <span>Tổng cân thật trên khay: <strong>${totals.eatenG}g</strong> · Ảnh ước lượng: <strong>${totals.aiGuessG}g</strong> (chênh lệch ${Math.round(((totals.aiGuessG - totals.eatenG)/totals.eatenG)*100)}%).</span>
                   </div>
                 ` : ''}
               </div>
@@ -964,7 +959,7 @@
                 ${TRAY_ITEMS.map(item => `
                   <div class="row-item">
                     <div>
-                      <strong>${item.name}</strong> (Cân thật: ${item.eatenG}g ${state.showStudentAiBenchmark ? '· AI đoán: ' + item.aiGuessG + 'g' : ''})
+                      <strong>${item.name}</strong> (${item.eatenG}g${state.showStudentAiBenchmark ? ' · ước lượng ' + item.aiGuessG + 'g' : ''})
                       <div class="mono">${item.conversion}</div>
                     </div>
                     <strong>${item.kcal} kcal</strong>
@@ -974,15 +969,15 @@
             `}
 
             <div class="dashed">
-              <span class="mono">GIÁO VIÊN ↔ NUTRITIONIST · PHẢN HỒI THỰC ĐƠN</span>
+              <h3 style="margin:0;">Báo cáo món trẻ hay bỏ thừa</h3>
               <div class="card-nested" style="margin-top:8px;">
                 <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
                   <div>
                     <strong>${state.teacherDishFeedback.dish}</strong>
                     <div style="font-size:13px; color:var(--muted);">Tỷ lệ bỏ thừa: <strong>${state.teacherDishFeedback.wastePct}% lớp</strong></div>
                   </div>
-                  <button type="button" class="btn-sm ${state.teacherDishFeedback.sent ? 'btn-olive' : ''}" onclick="state.teacherDishFeedback.sent=true; render(); showToast('Đã gửi phản hồi món thừa sang tab Nutritionist!');">
-                    ${state.teacherDishFeedback.sent ? (state.teacherDishFeedback.ackByNutritionist ? '✓ Nutritionist đã đổi món' : 'Đã gửi Nutritionist') : 'Gửi Nutritionist chỉnh tuần sau'}
+                  <button type="button" class="btn-sm ${state.teacherDishFeedback.sent ? 'btn-olive' : ''}" onclick="state.teacherDishFeedback.sent=true; render(); showToast('Đã gửi góp ý món ăn sang chuyên gia dinh dưỡng!');">
+                    ${state.teacherDishFeedback.sent ? (state.teacherDishFeedback.ackByNutritionist ? '✓ Đã đổi cho tuần sau' : 'Đã gửi chuyên gia') : 'Nhờ chuyên gia đổi món'}
                   </button>
                 </div>
               </div>
@@ -993,8 +988,8 @@
           <section class="card">
             <div style="display:flex; justify-content:space-between; align-items:center;">
               <div>
-                <span class="mono">ĐIỂM DANH 1 CHẠM (&lt; 2 PHÚT/LỚP)</span>
-                <h2>Chấm 5 mức ăn hết · GV không tính calo</h2>
+                <h2 style="margin:0;">Ghi nhận mức ăn của học sinh</h2>
+                <div style="font-size:13px; color:var(--muted);">Chạm nhanh tỷ lệ ăn hết sau bữa trưa</div>
               </div>
               <span class="pill pill-amber">${underEating.length} bé ăn &le; 50%</span>
             </div>
@@ -1007,12 +1002,12 @@
                   <div class="row-item" style="${stu.lunchPct <= 50 && !blockedByParent ? 'border-color:var(--amberInk); background:var(--amber);' : ''}">
                     <div>
                       <strong>${stu.name}</strong>
-                      ${blockedByParent ? `<div style="color:var(--danger); font-weight:600;">Phụ huynh đang TẮT đồng ý chia sẻ (Luật 91/2025)</div>` : `<div style="font-size:13px; color:var(--muted);">Mức ăn: <strong>${lunchLabel(stu.lunchPct)}</strong> (${kcalEaten} kcal)</div>`}
+                      ${blockedByParent ? `<div style="color:var(--danger); font-weight:600;">Phụ huynh đang tạm tắt chia sẻ hồ sơ</div>` : `<div style="font-size:13px; color:var(--muted);">Mức ăn: <strong>${lunchLabel(stu.lunchPct)}</strong> (${kcalEaten} kcal)</div>`}
                     </div>
-                    ${blockedByParent ? `<span class="pill pill-danger">Ẩn theo consent</span>` : `
+                    ${blockedByParent ? `<span class="pill pill-danger">Đang ẩn</span>` : `
                       <div style="display:flex; gap:4px; flex-wrap:wrap;">
                         ${[100, 75, 50, 25, 0].map(pct => `
-                          <button type="button" class="btn-sm ${stu.lunchPct === pct ? 'btn-olive' : ''}" onclick="state.roster[${idx}].lunchPct=${pct}; if('${stu.id}'==='ma'){state.dinnerNoteText='Hôm nay Minh An ăn ${pct}% khay trưa (' + Math.round(${totals.kcal}*${pct}/100) + '/${totals.kcal} kcal). ' + (${pct}<75 ? 'Tối nay bố mẹ ưu tiên thêm 1 miếng cá/đậu hũ + 1 hũ sữa chua ít đường nhé.' : 'Bé ăn rất tốt, tối duy trì bữa cân bằng nhẹ nhàng là đủ.'); state.dinnerCompensated=false;} render();">${pct}%</button>
+                          <button type="button" class="btn-sm ${stu.lunchPct === pct ? 'btn-olive' : ''}" onclick="state.roster[${idx}].lunchPct=${pct}; if('${stu.id}'==='ma'){state.dinnerNoteText='Hôm nay Minh An ăn ${pct}% khay trưa (' + Math.round(${totals.kcal}*${pct}/100) + '/${totals.kcal} kcal). ' + (${pct}<75 ? 'Tối nay bố mẹ ưu tiên thêm 1 miếng cá hoặc đậu hũ cùng 1 hũ sữa chua ít đường nhé.' : 'Con ăn rất tốt, tối duy trì bữa cân bằng nhẹ nhàng là đủ.'); state.dinnerCompensated=false;} render();">${pct}%</button>
                         `).join('')}
                       </div>
                     `}
@@ -1032,23 +1027,22 @@
         <section class="card" style="padding:24px;">
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
             <div>
-              <span class="mono">CHẾ ĐỘ CHIẾU TV LỚP HỌC (AN TOÀN TÂM LÝ)</span>
-              <h2 style="font-size:24px; margin-top:4px;">Lũy Tre Măng Non · Lớp 3A</h2>
-              <p style="margin:4px 0 0; color:var(--muted);">Chỉ hiển thị tiến độ tập thể, Bụi Tre &amp; Hoa Tre Vàng — tuyệt đối KHÔNG chiếu tên bé ăn ít, cân nặng hay dị ứng.</p>
+              <h2 style="font-size:24px; margin:0;">Bụi Tre Măng Non · Lớp 3A</h2>
+              <p style="margin:4px 0 0; color:var(--muted);">Màn hình cổ vũ tập thể — hoàn toàn không hiển thị cân nặng hay xếp hạng từng bạn.</p>
             </div>
-            <span class="pill">Không xếp hạng cá nhân</span>
+            <span class="pill">Cùng lớn mỗi ngày</span>
           </div>
 
           <div class="grid-2" style="align-items:center;">
             <div style="display:flex; justify-content:center;">
-              ${mangNonSvg(220, 'Chạm cổ vũ cả lớp 3A!')}
+              ${mangNonSvg(220, 'Chạm cổ vũ Lớp 3A!')}
             </div>
             <div style="display:grid; gap:12px;">
               ${classGardenSvg(basePoints)}
               <div class="card-nested" style="background:var(--sageWash);">
-                <strong>Mục tiêu tập thể tuần này của Lớp 3A:</strong>
-                <span>• Cả lớp cùng sưu tầm thêm món mới vào Sổ Sticker Food-dex (hiện đã góp ${unlockedCount} huy hiệu mẫu).</span>
-                <span>• Mốc tiếp theo: <strong>12 đốt tre</strong> để nở <strong>Hoa Tre Vàng</strong> &amp; đổi tiết sinh hoạt <em>"Đầu bếp nhí"</em>!</span>
+                <strong>Mục tiêu vui tuần này của Lớp 3A:</strong>
+                <span>• Cả lớp cùng thử thêm món mới và ăn đủ phần rau xanh trong bữa trưa.</span>
+                <span>• Mốc tiếp theo: <strong>12 đốt tre</strong> để nở <strong>Hoa Tre Vàng</strong> và tổ chức giờ sinh hoạt <em>"Đầu bếp nhí"</em>!</span>
               </div>
             </div>
           </div>
@@ -1068,7 +1062,7 @@
     function render(shouldPersist = true) {
       if (shouldPersist) persistAndSync();
       document.getElementById('sim-root').setAttribute('data-theme', state.theme);
-      document.getElementById('theme-toggle').textContent = state.theme === 'light' ? 'Chế độ tối (Darkroom)' : 'Chế độ sáng (Field Notes)';
+      document.getElementById('theme-toggle').textContent = state.theme === 'light' ? 'Chế độ tối' : 'Chế độ sáng';
 
       document.querySelectorAll('.role-tab').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.tab === activeTab);
@@ -1076,8 +1070,8 @@
 
       const badge = document.getElementById('active-child-badge');
       badge.textContent = state.consentGranted
-        ? 'Lớp 3A · Minh An Consent BẬT · ' + (state.allergies.peanut ? 'Dị ứng Đậu phộng' : 'Không dị ứng')
-        : 'Minh An · PHỤ HUYNH ĐÃ RÚT CONSENT';
+        ? 'Lớp 3A · Bé Minh An'
+        : 'Minh An · Phụ huynh đã ẩn chia sẻ';
       badge.className = state.consentGranted ? 'pill' : 'pill pill-danger';
 
       const ws = document.getElementById('workspace');
